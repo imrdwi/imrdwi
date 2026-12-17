@@ -10,6 +10,6 @@ Senior Backend Engineer based in Yogyakarta, Indonesia. I've spent 7+ years buil
 
 ### Links
 
-- [Portfolio](https://rizkik.me)
+- [Portfolio](https://rizki.me)
 - [LinkedIn](https://linkedin.com/in/imrdwi)
-- [Email](mailto:rizki@ortu.dev)
+- [Email](mailto:hello@rizki.me)
